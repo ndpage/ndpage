@@ -1,7 +1,10 @@
 ### Hi there 👋
-I'm Nathan! I am a software engineer at Bosch and a graduate student in Computer Science at Clemson University 🐅
-- 🌱 Currently growing my software engineering skills
-- 🤝 I’m looking to collaborate on projects developing softwar for embedded systems, cloud services, or anything in between! 
+I'm Nathan! I am a software engineer at Bosch and a graduate student in Computer Science at Clemson University 🐅 I have extensive experience in embedded software development for off-highway vehicles. I love learning new skills and technologies. 
+
+Please feel free to send an invitation on LinkedIn and I look forward to connecting with you! 
+### Overview
+- 🌱 Currently learning advanced topics in computer science including artificial intelligence and machine learning 
+- 🤝 I'd love to collaborate on embedded software, C and C++ development, IoT, and cloud services 
 - 📫 How to reach me: [linkedin](https://www.linkedin.com/in/nathanpage2/)
 
 <!--
