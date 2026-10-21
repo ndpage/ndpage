@@ -5,7 +5,7 @@ Please feel free to send an invitation on LinkedIn and I look forward to connect
 ### Overview
 - 🌱 Currently learning advanced topics in computer science including artificial intelligence and machine learning 
 - 🤝 I'd love to collaborate on embedded software, C and C++ development, IoT, and cloud services 
-- 📫 How to reach me: [linkedin](https://www.linkedin.com/in/nathanpage2/)
+- 📫 How to reach me: [linkedin](https://www.linkedin.com/in/nathanpage2/), email: dev@nathanpage.me
 
 <!--
 **ndpage/ndpage** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
